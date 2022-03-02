@@ -8,6 +8,11 @@
 * Implement branch model
 # Forking Workflow
 * Fork the complete repository, from the owner code (1) into the other user’s repository.
+# Pull request strategy
+This strategy allows to protect of the code and allow only integrate validated and reviewed commits. The most important rules for the Pull request strategy are:
+* Minimun approvals
+* Status check
+* Build validation
 # Feature Branch Model
 * The main branch only contains production-ready code.
 * For new developments should be used feature branch (2).
