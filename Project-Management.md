@@ -1,0 +1,1 @@
+Project management is an essential activity for DevOps because allows the teams to track the projects and link the requirements with the code and the DevOps practices.
