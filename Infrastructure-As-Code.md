@@ -33,6 +33,17 @@ This best practice consists in executing conde analysis to the infrastructure te
 
 This best practice involves implementing semantic versioning and artifacts management to the infrastructure templates.
 
+## IaC Declarative Approaches (New concept)
+
+**Infrastructure First**
+
+In this approach, the implementation of the infrastructure starts with the creation of the needed resources in a sandbox environment. The resources are created manually from Administration Panels. 
+After the resources are created, we can generate the templates, and then stored them into code repositories, for a later updates.
+
+**Model/Code First**
+
+In this approach, the deployment of the infrastructure starts with the creation of the templates (.bicep, ARM, Cloud Formation, Terraform.. ), but applying the version control best practices. Once there is a stable version of the template, tested, verified, and deployed into a sandbox environment. The new template version is integrated into the production branches and deployed to the production environments.
+
 # Tools
 * ARM Templates
 * .bicep templates
