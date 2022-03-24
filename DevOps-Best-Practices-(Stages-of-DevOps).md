@@ -14,7 +14,7 @@
 * Change failure rate
 ## Infrastructure As Code
 ### Metrics
-* Aprovisioning environment time
+* Application Environment Provisioning
 ## Artifacts Management
 ## Multidisciplinary Pipelines
 # References
