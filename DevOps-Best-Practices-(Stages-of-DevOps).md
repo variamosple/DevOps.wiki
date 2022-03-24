@@ -14,6 +14,7 @@
 ## Automated Tests
 ### Metrics
 * Change failure rate
+* Pass/fail rate
 ## Infrastructure As Code
 ### Metrics
 * Environment provisioning time
