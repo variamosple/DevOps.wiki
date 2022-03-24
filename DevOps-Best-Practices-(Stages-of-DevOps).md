@@ -9,12 +9,14 @@
 * Change failure rate
 * Recovery time
 ## Code Analysis
+### Metrics
+* Fix code smell time
 ## Automated Tests
 ### Metrics
 * Change failure rate
 ## Infrastructure As Code
 ### Metrics
-* Environment Provisioning Time
+* Environment provisioning time
 ## Artifacts Management
 ## Multidisciplinary Pipelines
 # References
