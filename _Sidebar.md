@@ -4,6 +4,12 @@
 * [Metrics for DevOps Adoption](https://github.com/variamosple/DevOps/wiki/Metrics-for-DevOps-Adoption)
 ## References
 * [DevOps Adoption Strategies: Principles, Processes, Tools, and Trends [1]](https://learning-oreilly-com.ezproxy.eafit.edu.co/library/view/devops-adoption-strategies/9781801076326/) 
+* [[179]-Forrester Research on DevOps Quality Metrics that Matter](https://eafit.sharepoint.com/:b:/s/jasotovdocs/EbCo7FaDY6FIh7ZvcEDx0BcBbnCA-3NMWLokIwuk-W5Hvw?e=xerBF6)
+
+## DevOps Adoption Paper
+
+* [DevOps Adoption Paper](https://github.com/variamosple/DevOps/wiki/DevOps-Adoption-Paper)
+
 ## Code Labs
 
 * [variamosple/DevOps repository](https://github.com/variamosple/DevOps)
