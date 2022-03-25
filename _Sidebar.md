@@ -15,5 +15,6 @@
 ## Code Labs
 
 * [variamosple/DevOps repository](https://github.com/variamosple/DevOps)
+* [Variamos Project in Azure DevOps](https://dev.azure.com/jsoto25/Variamos)
 
 ## [Terms](https://github.com/variamosple/DevOps/wiki/Terms)
