@@ -1,0 +1,2 @@
+# [Metric](https://www.xenonstack.com/blog/devops-metrics) 
+The term Metric means “a system or standard of measurement.” that is used to improve the overall performance of the environment in which it is adopted.
