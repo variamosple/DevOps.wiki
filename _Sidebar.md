@@ -5,9 +5,9 @@
 * [Infrastructure As Code](https://github.com/variamosple/DevOps/wiki/Infrastructure-As-Code)
 ## References
 * [DevOps Adoption Strategies: Principles, Processes, Tools, and Trends [1]](https://learning-oreilly-com.ezproxy.eafit.edu.co/library/view/devops-adoption-strategies/9781801076326/) 
-* [[179]-Forrester Research on DevOps Quality Metrics that Matter](https://eafit.sharepoint.com/:b:/s/jasotovdocs/EbCo7FaDY6FIh7ZvcEDx0BcBbnCA-3NMWLokIwuk-W5Hvw?e=xerBF6)
+* [Forrester Research on DevOps Quality Metrics that Matter-[179]](https://eafit.sharepoint.com/:b:/s/jasotovdocs/EbCo7FaDY6FIh7ZvcEDx0BcBbnCA-3NMWLokIwuk-W5Hvw?e=xerBF6)
 * [Choosing the Right Metrics for DevOps Adoption](https://devops.com/choosing-the-right-metrics-for-devops-adoption/)
-
+* [CMMI guided process improvement for DevOps projects: an exploratory case study-[2500]](https://dl.acm.org/doi/10.1145/2904354.2904372)
 ## DevOps Adoption Paper
 
 * [DevOps Adoption Paper](https://github.com/variamosple/DevOps/wiki/DevOps-Adoption-Paper)
