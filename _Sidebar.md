@@ -19,6 +19,6 @@
 
 ## Boards and Tools
 
-* [Boards and Tools](https://github.com/variamosple/DevOps/wiki/DevOps-Adoption-Paper)
+* [Boards and Tools](https://github.com/variamosple/DevOps/wiki/Boards-and-Tools)
 
 ## [Terms](https://github.com/variamosple/DevOps/wiki/Terms)
