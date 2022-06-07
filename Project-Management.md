@@ -8,6 +8,8 @@ Project management is an essential activity for DevOps because allows the teams 
 
 ### Benefits
 
+* Sprints are available in Scrum type projects
+
 ### Disadvantages
 
 * Doesn't support Features
