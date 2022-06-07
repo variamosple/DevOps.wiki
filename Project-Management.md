@@ -4,8 +4,12 @@ Project management is an essential activity for DevOps because allows the teams 
 
 ## JIRA
 
+* [Variamos DevOps Adoption/JIRA Board](https://jasotov.atlassian.net/jira/software/c/projects/VDA/boards/1/roadmap)
+
 ### Benefits
+
 ### Disadvantages
+
 * Doesn't support Features
 
 ## Azure DevOps Boards
@@ -17,6 +21,8 @@ Project management is an essential activity for DevOps because allows the teams 
 ### Disadvantages
 
 ## GitHub Projects
+
+* [Variamos DevOps Adoption/GitHub Project](https://github.com/orgs/variamosple/projects/3/views/1)
 
 ### Benefits
 
