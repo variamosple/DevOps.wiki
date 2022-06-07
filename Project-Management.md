@@ -31,3 +31,4 @@ Project management is an essential activity for DevOps because allows the teams 
 * Doesn't support Features
 * Doesn't support User Stories
 * Doesn't support Epics
+* Custom fields only supports until 15 entries.
