@@ -20,5 +20,6 @@
 ## Boards and Tools
 
 * [Boards and Tools](https://github.com/variamosple/DevOps/wiki/Boards-and-Tools)
+* [Project Management](https://github.com/variamosple/DevOps/wiki/Project-Management)
 
 ## [Terms](https://github.com/variamosple/DevOps/wiki/Terms)
