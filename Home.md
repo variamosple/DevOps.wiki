@@ -1,3 +1,3 @@
 # DevOps Adoption Strategy
 
-![DevOps](https://shared-assets.adobe.com/link/251f9dc6-3e81-4798-799c-e4a1c8ba0cd9)
+![DevOps](https://pro2-bar-s3-cdn-cf4.myportfolio.com/27182bf5-4911-4ece-9f7f-4f55e61430c8/5e22940e-cd6a-4a2b-a806-81d726bf8e53.png?h=0a56d87aaff4dcec6781edb75fdfd66d)
