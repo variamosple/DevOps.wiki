@@ -11,6 +11,7 @@
 ## DevOps Adoption Paper
 
 * [DevOps Adoption Paper](https://github.com/variamosple/DevOps/wiki/DevOps-Adoption-Paper)
+* [Adopción de estrategias de DevOps en un proyecto de modelado de líneas de productos.](https://docs.google.com/document/d/110DWgMxoU5wW3VZfP_fwQCZ2UVn5MUs1owwrLGcKJuI/edit?usp=sharing)
 
 ## Code Labs
 
