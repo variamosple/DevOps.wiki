@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/41553182/155251219-ff8acb86-15a3-4b7d-a3d2-9e904b1fdf5e.png)
+![Variamos Version Control WorkflowV1 0](https://user-images.githubusercontent.com/41553182/178623742-6974b092-f04e-4ec5-bbc1-c01a1ea68e34.png)
 
 
 # Activities related to the practice
